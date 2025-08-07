@@ -20,8 +20,7 @@
       "targetField": "title"
     },
     "description": {
-      "type": "text",
-      "maxLength": 80
+      "type": "text"
     },
     "content": {
       "type": "text"
