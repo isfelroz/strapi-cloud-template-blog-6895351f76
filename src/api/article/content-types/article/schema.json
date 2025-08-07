@@ -15,19 +15,32 @@
     "title": {
       "type": "string"
     },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
+    },
     "description": {
       "type": "text",
       "maxLength": 80
     },
-    "slug": {
-      "type": "uid",
-      "targetField": "title"
+    "content": {
+      "type": "text"
+    },
+    "topic": {
+      "type": "string"
+    },
+    "keywords": {
+      "type": "string"
     },
     "cover": {
       "type": "media",
       "multiple": false,
       "required": false,
-      "allowedTypes": ["images", "files", "videos"]
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos"
+      ]
     },
     "author": {
       "type": "relation",
@@ -41,9 +54,14 @@
       "target": "api::category.category",
       "inversedBy": "articles"
     },
-    "blocks": {
-      "type": "dynamiczone",
-      "components": ["shared.media", "shared.quote", "shared.rich-text", "shared.slider"]
+    "meta_description": {
+      "type": "text"
+    },
+    "seo_title": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
     }
   }
 }
